@@ -17,7 +17,7 @@ let package = Package(
         .package(url: "https://github.com/apache/cordova-ios.git", from: "8.0.0"),
         // The twin of plugin.xml's TSLocationManager <pod spec>: change both together. TSBackgroundFetch
         // comes through the BackgroundGeolocation product, which re-exports it; src/ios does not import it. (WO-195)
-        .package(url: "https://github.com/transistorsoft/native-background-geolocation.git", .upToNextMinor(from: "4.9.0"))
+        .package(url: "https://github.com/transistorsoft/native-background-geolocation.git", .upToNextMinor(from: "4.10.0"))
     ],
     targets: [
         .target(

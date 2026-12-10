@@ -559,6 +559,7 @@ public class CDVBackgroundGeolocation extends CordovaPlugin {
         if (options.has("persist"))         { builder.setPersist(options.getBoolean("persist")); }
         if (options.has("timeout"))         { builder.setTimeout(options.getInt("timeout")); }
         if (options.has("maximumAge"))      { builder.setMaximumAge(options.getLong("maximumAge")); }
+        if (options.has("allowStale"))      { builder.setAllowStale(options.getBoolean("allowStale")); }
         if (options.has("desiredAccuracy")) { builder.setDesiredAccuracy(options.getInt("desiredAccuracy")); }
 
         getAdapter().getCurrentPosition(builder.build());
