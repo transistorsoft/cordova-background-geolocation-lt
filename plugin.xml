@@ -53,7 +53,7 @@
                      apps need <preference name="deployment-target" value="15.0" />. -->
                 <!-- (WO-195) nospm: cordova-ios 8 skips this pod and uses Package.swift; the twin of its
                      native-background-geolocation requirement, so change both together. -->
-                <pod name="TSLocationManager" spec="~> 4.9.0" nospm="true"/>
+                <pod name="TSLocationManager" spec="~> 4.10.0" nospm="true"/>
             </pods>
         </podspec>
 

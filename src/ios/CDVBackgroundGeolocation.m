@@ -652,6 +652,9 @@
     if (options[@"maximumAge"]) {
         request.maximumAge = [options[@"maximumAge"] intValue];
     }
+    if (options[@"allowStale"]) {
+        request.allowStale = [options[@"allowStale"] boolValue];
+    }
     if (options[@"persist"]) {
         request.persist = [options[@"persist"] boolValue];
     }
