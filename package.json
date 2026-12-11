@@ -48,6 +48,11 @@
         "cordova": ">=7.1.0",
         "cordova-android": ">=7.0.0",
         "cordova-ios": ">=4.4.0"
+      },
+      "5.7.0": {
+        "cordova": ">=7.1.0",
+        "cordova-android": ">=7.0.0",
+        "cordova-ios": ">=8.0.0"
       }
     }
   },
